@@ -1,0 +1,44 @@
+# Microsoft MarkItDown - 문서 변환 도구 정리
+
+## 1. 개요
+
+MarkItDown은 Microsoft의 오픈소스 Python 라이브러리로,
+거의 모든 종류의 파일을 Markdown 형식으로 변환해주는 도구.
+AI(LLM) 학습 및 문서 분석 파이프라인에 최적화되어 있음.
+
+- 라이선스 : MIT (무료 상업 사용 가능)
+- GitHub : https://github.com/microsoft/markitdown
+
+---
+
+## 2. 지원 파일 형식
+
+| 카테고리 | 지원 형식 |
+|---|---|
+| 오피스 문서 | PDF, Word(.docx), PowerPoint(.pptx), Excel(.xlsx) |
+| 이미지 | JPG, PNG 등 (EXIF 메타데이터 + OCR 텍스트 추출) |
+| 오디오 | WAV, MP3 (음성을 텍스트로 자동 변환) |
+| 웹 | HTML |
+| 데이터 | CSV, JSON, XML |
+| 압축 파일 | ZIP (내부 파일 자동 처리) |
+| 전자책 | EPub |
+| 이메일 | Outlook .msg 파일 |
+| 동영상 URL | YouTube URL (자막/스크립트 자동 추출) |
+
+---
+
+## 3. 주요 기능
+
+- 구조 보존 : 제목, 표, 목록, 링크 등 문서 구조 그대로 변환
+- AI 이미지 설명 : GPT-4o 연동으로 이미지 내용을 텍스트로 변환
+- MCP 서버 지원 : Claude Desktop 등 AI 앱과 직접 연동 가능
+- 플러그인 시스템 : markitdown-ocr 등 확장 기능 지원
+- Azure 연동 : Microsoft Azure Document Intelligence 연동 지원
+- 음성 변환 : 오디오 및 YouTube 자동 텍스트 변환
+
+---
+
+## 4. 설치 방법
+
+```bash
+pip install 'markitdown[all]'
